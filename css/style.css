@@ -1,0 +1,122 @@
+head {
+    font-family: audiowide;
+    color: white;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-top: 20px;
+    margin: 0;
+    margin-top: -250px;
+    margin-right: 400px;
+}
+
+img.Logo-Arrows {
+    width: 800px;
+    height: 800px;
+    display: block;
+    margin: 0;
+    margin-top: 160px;
+    margin-left: 350px;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    font-family: "Audiowide";
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    text-align: left;
+    font-family: "Audiowide";
+    color: rgb(255, 0, 225);
+    margin: 0px;
+    padding: 0px;
+
+    padding: 30px 0;
+    margin-left: 550px;
+    margin-top: 10px;
+}
+.diamond-diamond-lucky {
+    letter-spacing: 50px;
+    margin-top: -560px;
+    margin-left: 55px;
+}
+
+h2 {
+    font-size: 60px;
+    text-align: center;
+    font-family: "Audiowide";
+}
+
+img.Slot-Machine-TRYNOW {
+    width: 1000px;
+    height: 1000px;
+    display: block;
+    margin: -70px auto 0;
+    padding: 0;
+}
+.click-button {
+    font-family: "Audiowide";
+    width: 370px;
+    height: 60px;
+    background-color: black;
+    border: 3px solid #00FFA7;
+    border-radius: 10px;
+    color: rgb(255, 0, 225);
+    font-size: 24px;
+    cursor: pointer;
+    margin-left: 312px;
+    margin-top: 150px;
+    box-shadow: 0 0 12px #00FFA7;
+    transition: background-color 0.2s ease;
+}
+
+.click-button:hover {
+    background-color: rgba(0, 92, 212, 0.8);
+}
+
+.click-button:active {
+    background-color: rgba(0, 92, 212, 0.5);
+}
+
+.click-count {
+    color: rgb(255, 78, 78);
+    font-family: "Audiowide";
+    font-size: 20px;
+    margin-top: 12px;
+    margin-left: 312px;
+}
+
+.after-100 {
+    color: rgb(0, 85, 255);
+    font-family: "Audiowide";
+    font-size: 18px;
+    margin-top: 8px;
+    margin-left: 312px;
+}
+
+.after-200 {
+    color:rgb(0, 63, 190);
+    font-family: "Audiowide";
+    font-size: 17px;
+    margin-top: 6px;
+    margin-left: 312px;
+}
+
+.after-300 {
+    color:rgb(0, 36, 109);
+    font-family: "Audiowide";
+    font-size: 16px;
+    margin-top: 6px;
+    margin-left: 312px;
+}
